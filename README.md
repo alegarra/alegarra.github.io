@@ -1,6 +1,8 @@
 # Andres Legarra
 
 <img src="puilaurens.jpg" alt="Drawing" style="width: 200px;"/>
+<img src="verona.JPG" alt="Drawing" style="width: 200px;"/>
+
 
 
 [comment]: # (![](https://www.dropbox.com/s/uq9ssnluafjmovk/puilaurens.jpg?dl=0 ) )
@@ -113,4 +115,6 @@ GenPhySE, INRA Toulouse, Nov 19-23, 2018. All slides are [here](slides_all_toni_
 * a [short bio](short_bio.txt)
 * a [long CV](CvFullAscii.pdf)
 
+## Miscellaneous
 
+* An [interview in Basque](https://guaixe.tok-md.com/pdf/889_GUAIXE_20240112.pdf) (actually the interview was in Spanish and then translated; I can read it but could not have said those words).
