@@ -118,3 +118,4 @@ GenPhySE, INRA Toulouse, Nov 19-23, 2018. All slides are [here](slides_all_toni_
 ## Miscellaneous
 
 * An [interview in Basque](https://guaixe.tok-md.com/pdf/889_GUAIXE_20240112.pdf) (actually the interview was in Spanish and then translated; I can read it but could not have said those words).
+* An interview [in French](https://exploreur.univ-toulouse.fr/quand-la-selection-genetique-conserve-les-traditions)
