@@ -58,6 +58,26 @@ This is a course that is taught every two years at [UGA](http://nce.ads.uga.edu)
 
 I chat in [Acteon](http://acteon.webs.upv.es) and in [bluesky](https://bsky.app/profile/alegarra.bsky.social)
 
+## Shayle R. Searle notes on variance components
+
+These notes written by [Shayle R. Searle](https://en.wikipedia.org/wiki/Shayle_R._Searle) contain lots of algebra for REML, etc. It is often cited in early REML papers but the original source is hard to find
+
+```
+Searle, S. R. "Notes on variance component estimation." (1979).
+Biometrics Unit
+Warren Hall
+Cornell University
+Ithaca, New York 14853
+(C) Shayle R Searle
+```
+
+You can find the notes in pdf (thanks Fito Cantet for lending me a copy) here:
+
+- Chapters 1 to 3
+- Chapters 4 to 5
+- Chapters 6 to 8
+
+
 
 ### Notes on Linear Models for Breeding Value prediction (in Spanish)
 
