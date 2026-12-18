@@ -73,9 +73,9 @@ Ithaca, New York 14853
 
 You can find the notes in pdf (thanks Fito Cantet for lending me a copy) here:
 
-- Chapters 1 to 3
-- Chapters 4 to 5
-- Chapters 6 to 8
+- [Chapters 1 to 3](Searle1979a.pdf)
+- [Chapters 4 to 5](Searle1979b.pdf)
+- [Chapters 6 to 8](Searle1979c.pdf)
 
 
 
